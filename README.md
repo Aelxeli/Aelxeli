@@ -4,7 +4,7 @@
 
 **Analista de Suporte Técnico · Hardware, Redes e Infraestrutura de TI**
 
-São Gonçalo/RJ · Nordestino de Sergipe · Estudante de Análise e Desenvolvimento de Sistemas
+São Gonçalo/RJ · Sergipano · Estudante de Análise e Desenvolvimento de Sistemas
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eliel_Alexsander-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eliel-alexsander-4982071bb/)
 [![Tech no Dia Dia](https://img.shields.io/badge/Tech_no_Dia_Dia-Site-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://tecnodiadia.vercel.app)
